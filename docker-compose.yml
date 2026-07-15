@@ -1,0 +1,22 @@
+name: openship-template
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: openship
+      POSTGRES_USER: openship
+      POSTGRES_PASSWORD: openship
+    ports:
+      - "54322:5432"
+    volumes:
+      - openship_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U openship -d openship"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  openship_postgres_data:

@@ -1,8 +1,36 @@
-![openship](https://github.com/user-attachments/assets/75cba728-571e-4f6c-9c09-f3473d0f68b9)
+# Openship Fulfillment Template
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fopenship-org%2Fopenship%2F&stores=[{"type"%3A"postgres"}])
+Production-minded starter template for multi-channel order routing, product matching, supplier connections, webhooks and fulfillment automation.
+
+[![Use this template](https://img.shields.io/badge/Use_this_template-2ea44f?logo=github&logoColor=white)](https://github.com/pathtoresiliencebv/openship-template/generate)
+[![Template checks](https://github.com/pathtoresiliencebv/openship-template/actions/workflows/template-check.yml/badge.svg)](https://github.com/pathtoresiliencebv/openship-template/actions/workflows/template-check.yml)
+[![AGPL-3.0 License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE.md)
+
+## Start in five minutes
+
+```bash
+cp .env.example .env
+docker compose up -d postgres
+npm ci
+npm run template:check
+npm run dev
+```
+
+Open the dashboard at [localhost:3100](http://localhost:3100) and GraphQL at [localhost:3100/api/graphql](http://localhost:3100/api/graphql).
+
+Pair this with [pathtoresiliencebv/openfront-template](https://github.com/pathtoresiliencebv/openfront-template) for a self-hosted storefront plus an order-routing and fulfillment layer. The built-in Openfront shop and channel adapters support OAuth, GraphQL and signed webhooks. See [the compatibility guide](docs/STACK_COMPATIBILITY.md).
+
+> Based on [openshiporg/openship](https://github.com/openshiporg/openship). Upstream attribution and the AGPL-3.0 license are preserved. If you modify and offer this application over a network, review the AGPL source-availability obligations.
+
+## One-click deployment
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fpathtoresiliencebv%2Fopenship-template&stores=[{%22type%22%3A%22postgres%22}])
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/openship)
+
+## Upstream project
+
+![openship](https://github.com/user-attachments/assets/75cba728-571e-4f6c-9c09-f3473d0f68b9)
 
 Openship is an order router that connects the places where you're selling to the places where you're fulfilling. It automatically routes orders from your sales channels to your fulfillment partners, giving you complete control over your order flow.
 
@@ -79,9 +107,9 @@ openship/
 
 1. **Clone and install dependencies:**
    ```bash
-   git clone https://github.com/openship-org/openship.git
-   cd openship
-   npm install
+   git clone https://github.com/pathtoresiliencebv/openship-template.git
+   cd openship-template
+   npm ci
    ```
 
 2. **Configure environment variables:**
